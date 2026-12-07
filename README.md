@@ -64,3 +64,7 @@ demonstration only.
 
 Code comments and identifiers are in Italian (e.g. `Controllore` = checker, `maschera` = mask,
 `segnaposto` = placeholder). The app interface is in English.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
