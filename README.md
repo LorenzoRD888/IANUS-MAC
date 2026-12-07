@@ -6,7 +6,9 @@ You type a prompt with a supplier name, a raw material code or a formulation. IA
 placeholders right in the chat box, before you press Send. The AI still understands the question. It
 just never sees the secret.
 
-<!-- Demo: add a 15-second GIF here, e.g. docs/demo.gif -->
+![IANUS in ChatGPT: a resin grade becomes a description before Send](docs/demo.gif)
+
+*Typing a resin grade in ChatGPT: at level 3 IANUS replaces it with a description, so the AI knows what kind of resin it is, but not which product.*
 
 ```
 You type:   BASF will supply Tinuvin 292 for the new primer by Friday.
