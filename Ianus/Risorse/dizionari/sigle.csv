@@ -1,0 +1,74 @@
+sigla,classe
+HDI,aliphatic diisocyanate
+MDI,aromatic diisocyanate
+TDI,aromatic diisocyanate
+IPDI,aliphatic diisocyanate (cycloaliphatic)
+HMDI,aliphatic diisocyanate (cycloaliphatic)
+H12MDI,aliphatic diisocyanate (cycloaliphatic)
+EVA,ethylene-vinyl acetate copolymer
+PET,polyester (film/substrate)
+PEN,polyester (film/substrate)
+PVB,polyvinyl butyral
+PVDF,fluoropolymer
+PVF,fluoropolymer
+PMMA,acrylic polymer
+PP,polyolefin
+PE,polyolefin
+LDPE,polyolefin
+HDPE,polyolefin
+XLPE,crosslinked polyolefin
+PA6,polyamide
+PA66,polyamide
+PBT,thermoplastic polyester
+PU,polyurethane
+PUR,polyurethane
+TPU,thermoplastic polyurethane
+EPDM,olefin elastomer
+EPM,olefin elastomer
+SEBS,styrenic thermoplastic elastomer
+SBS,styrenic thermoplastic elastomer
+DBTL,organotin catalyst
+DBTDL,organotin catalyst
+BPA,bisphenol (resin intermediate)
+TMP,polyol (triol)
+NPG,polyol (glycol)
+MEK,ketone solvent
+MIBK,ketone solvent
+PGMEA,glycol ether acetate solvent
+DMF,amide solvent
+NMP,amide solvent
+TGIC,epoxy powder hardener
+HALS,HALS light stabilizer
+UVA,UV absorber (light stabilizer)
+DETA,aliphatic polyamine (hardener)
+TETA,aliphatic polyamine (hardener)
+IPDA,cycloaliphatic polyamine (hardener)
+DGEBA,aromatic diglycidyl ether (liquid epoxy resin)
+GMA,epoxy methacrylate (monomer)
+HEMA,hydroxy-functional methacrylate (monomer)
+MMA,methacrylic monomer
+BA,acrylic monomer
+ATH,flame-retardant filler (hydroxide)
+MDH,flame-retardant filler (hydroxide)
+MBTS,vulcanization accelerator
+TMTD,vulcanization accelerator
+DCP,organic peroxide (radical initiator)
+BPO,organic peroxide (radical initiator)
+GLYMO,epoxy silane (adhesion promoter)
+AMEO,aminosilane (adhesion promoter)
+MEMO,methacrylic silane (adhesion promoter)
+VTMO,vinylsilane (crosslinker/coupling agent)
+TiO2,white pigment (titanium dioxide type)
+SiO2,silica (filler / rheology additive)
+CaCO3,carbonate mineral filler
+BaSO4,sulfate mineral filler
+ZnO,zinc oxide (activator / pigment)
+Al(OH)3,flame-retardant filler (hydroxide)
+Mg(OH)2,flame-retardant filler (hydroxide)
+Al2O3,alumina (filler / abrasive)
+Fe2O3,colored inorganic pigment (metal oxide)
+Fe3O4,colored inorganic pigment (metal oxide)
+Cr2O3,colored inorganic pigment (metal oxide)
+Sb2O3,flame-retardant synergist (oxide)
+CO2,carbon dioxide (gas)
+H2O,water

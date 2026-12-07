@@ -1,0 +1,1154 @@
+{
+ "versione": 2,
+ "dizionario": {
+  "aziende": [
+   "Veltra",
+   "Termoplast Srl|Termoplast",
+   "Chimica Adriatica"
+  ],
+  "materiePrime": [
+   "Resina XR-77"
+  ],
+  "persone": [
+   "Giulia Rossi"
+  ],
+  "luoghi": [
+   "Via dei Tigli 4"
+  ],
+  "altre": [
+   "Progetto Aurora",
+   "Zeta-9",
+   "347 555 0199"
+  ],
+  "codici": [
+   "PRJ-####"
+  ]
+ },
+ "casi": [
+  {
+   "id": 1,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Formula: Epikote 828 100 parti, Aradur 3486 32 parti.",
+   "si": [
+    "Epikote 828",
+    "Aradur 3486",
+    "100 parti",
+    "32 parti"
+   ],
+   "no": []
+  },
+  {
+   "id": 2,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Aggiungere Byk-310 allo 0,3% e Aerosil R972 al 2%.",
+   "si": [
+    "Byk-310",
+    "Aerosil R972",
+    "0,3%",
+    "2%"
+   ],
+   "no": []
+  },
+  {
+   "id": 3,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Solvente: Dowanol PM 15 phr.",
+   "si": [
+    "Dowanol PM",
+    "15 phr"
+   ],
+   "no": []
+  },
+  {
+   "id": 4,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "DGEBA (CAS 1675-54-3) con IPDA (CAS 2855-13-2).",
+   "si": [
+    "1675-54-3",
+    "2855-13-2"
+   ],
+   "no": [
+    "DGEBA",
+    "IPDA"
+   ]
+  },
+  {
+   "id": 5,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Setalux 1767\t55,0\nDesmodur N75\t20,5\nByk-333\t0,5",
+   "si": [
+    "Setalux 1767",
+    "Desmodur N75",
+    "Byk-333",
+    "55,0",
+    "20,5",
+    "0,5"
+   ],
+   "no": []
+  },
+  {
+   "id": 6,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Epikote 828;100\nAradur 42;32\nDynasylan GLYMO;1,5",
+   "si": [
+    "Epikote 828",
+    "Aradur 42",
+    "Dynasylan GLYMO",
+    "100",
+    "32",
+    "1,5"
+   ],
+   "no": []
+  },
+  {
+   "id": 7,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "For the new primer use Bayhydur 3100 at 12 wt% and Tinuvin 1130 at 2 wt%.",
+   "si": [
+    "Bayhydur 3100",
+    "12 wt%",
+    "Tinuvin 1130",
+    "2 wt%"
+   ],
+   "no": []
+  },
+  {
+   "id": 8,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Carica: TiO2 20 %, Al(OH)3 30 %, catalizzatore DBTL 0,05 %.",
+   "si": [
+    "20 %",
+    "30 %",
+    "0,05 %"
+   ],
+   "no": [
+    "TiO2",
+    "Al(OH)3",
+    "DBTL"
+   ]
+  },
+  {
+   "id": 9,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "- Setalux 1767: 60 %\n- Desmodur N3390: 25 %\n- Tinuvin 292: 1 %",
+   "si": [
+    "Setalux 1767",
+    "Desmodur N3390",
+    "Tinuvin 292",
+    "60 %",
+    "25 %",
+    "1 %"
+   ],
+   "no": []
+  },
+  {
+   "id": 10,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Offerta Evonik: Dynasylan GLYMO a 14,50 €/kg.",
+   "si": [
+    "Evonik",
+    "Dynasylan GLYMO",
+    "14,50 €/kg"
+   ],
+   "no": []
+  },
+  {
+   "id": 11,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Il fornitore BASF propone Joncryl 587 in alternativa a Hexion.",
+   "si": [
+    "BASF",
+    "Joncryl 587",
+    "Hexion"
+   ],
+   "no": []
+  },
+  {
+   "id": 12,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Catalizzatore: dibutilstagno dilaurato 0,1 parti.",
+   "si": [
+    "0,1 parti"
+   ],
+   "no": [
+    "dibutilstagno dilaurato"
+   ]
+  },
+  {
+   "id": 13,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Usiamo Kronos 2310 15 % e Tinuvin 292 1 %.",
+   "si": [
+    "Kronos 2310",
+    "15 %",
+    "Tinuvin 292",
+    "1 %"
+   ],
+   "no": []
+  },
+  {
+   "id": 14,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Indurire a 150 °C per 30 minuti, poi post-cura a 180 °C.",
+   "si": [
+    "150 °C",
+    "180 °C"
+   ],
+   "no": []
+  },
+  {
+   "id": 15,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Viscosità 1200 mPa·s, Tg 135 °C.",
+   "si": [
+    "1200 mPa·s",
+    "135 °C"
+   ],
+   "no": []
+  },
+  {
+   "id": 16,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Isocianato HDI trimero con NCO 21,8%.",
+   "si": [
+    "21,8%"
+   ],
+   "no": [
+    "HDI"
+   ]
+  },
+  {
+   "id": 17,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Il CAS 25068-38-6 è la resina base.",
+   "si": [
+    "25068-38-6"
+   ],
+   "no": []
+  },
+  {
+   "id": 18,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Additivo antischiuma Byk-A530 0,2 parti, disperdente Disperbyk 2010 1,2 parti.",
+   "si": [
+    "Byk-A530",
+    "Disperbyk 2010",
+    "0,2 parti",
+    "1,2 parti"
+   ],
+   "no": []
+  },
+  {
+   "id": 19,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Acetato di butile 24 kg, xilene 10 kg.",
+   "si": [
+    "24 kg",
+    "10 kg"
+   ],
+   "no": [
+    "Acetato di butile",
+    "xilene"
+   ]
+  },
+  {
+   "id": 20,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Prezzo concordato 9,20 EUR/kg per 5 t.",
+   "si": [
+    "9,20 EUR/kg"
+   ],
+   "no": []
+  },
+  {
+   "id": 21,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Silano Silquest A-174 0,8 phr per l'adesione.",
+   "si": [
+    "Silquest A-174",
+    "0,8 phr"
+   ],
+   "no": []
+  },
+  {
+   "id": 22,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Elvax 150 100, Luperox TBEC 1,5.",
+   "si": [
+    "Elvax 150",
+    "Luperox TBEC",
+    "1,5"
+   ],
+   "no": []
+  },
+  {
+   "id": 23,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Resina XR-77 al 40 % con Veltra come cliente.",
+   "si": [
+    "Resina XR-77",
+    "40 %",
+    "Veltra"
+   ],
+   "no": []
+  },
+  {
+   "id": 24,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Il cliente Termoplast ha chiesto un campione.",
+   "si": [
+    "Termoplast"
+   ],
+   "no": []
+  },
+  {
+   "id": 25,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Chimica Adriatica consegna il Dowanol PM venerdì.",
+   "si": [
+    "Chimica Adriatica",
+    "Dowanol PM"
+   ],
+   "no": [
+    "venerdì"
+   ]
+  },
+  {
+   "id": 26,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Progetto PRJ-2041: nuova vernice classe H.",
+   "si": [
+    "PRJ-2041"
+   ],
+   "no": [
+    "classe H"
+   ]
+  },
+  {
+   "id": 27,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Veltra e Termoplast Srl usano lo stesso indurente.",
+   "si": [
+    "Veltra",
+    "Termoplast Srl"
+   ],
+   "no": []
+  },
+  {
+   "id": 28,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Usare Aerosil 200 al posto di Aerosil R972.",
+   "si": [
+    "Aerosil 200",
+    "Aerosil R972"
+   ],
+   "no": []
+  },
+  {
+   "id": 29,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Epossidica bisfenolo A 70 parti, anidride metiltetraidroftalica 85 parti.",
+   "si": [
+    "70 parti",
+    "85 parti"
+   ],
+   "no": []
+  },
+  {
+   "id": 30,
+   "motore": "mac",
+   "gruppo": "Chemistry",
+   "testo": "Scheda: Omyacarb 2 35 phr, Vinnapas EP 400 100 phr.",
+   "si": [
+    "Omyacarb 2",
+    "Vinnapas EP 400",
+    "35 phr",
+    "100 phr"
+   ],
+   "no": []
+  },
+  {
+   "id": 31,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Riunione spostata a martedì alle 10, il 30% del budget va alla formazione.",
+   "si": [],
+   "no": [
+    "martedì",
+    "10",
+    "30%"
+   ]
+  },
+  {
+   "id": 32,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Lotto 2024-11-07, rev. 3.2, norma IEC 60034-18-41.",
+   "si": [],
+   "no": [
+    "2024-11-07",
+    "3.2",
+    "IEC 60034-18-41"
+   ]
+  },
+  {
+   "id": 33,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Il BA del progetto è pronto, PP. 12-14 del manuale.",
+   "si": [],
+   "no": [
+    "BA",
+    "PP",
+    "12-14"
+   ]
+  },
+  {
+   "id": 34,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Presenze corso sicurezza: Produzione 34, Qualità 8.",
+   "si": [],
+   "no": [
+    "Produzione",
+    "34",
+    "Qualità",
+    "8"
+   ]
+  },
+  {
+   "id": 35,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Ho bevuto 2 caffè e camminato 5 km.",
+   "si": [],
+   "no": [
+    "2 caffè",
+    "5 km"
+   ]
+  },
+  {
+   "id": 36,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Le prove saranno ripetute la prossima settimana in laboratorio.",
+   "si": [],
+   "no": [
+    "prove",
+    "settimana",
+    "laboratorio"
+   ]
+  },
+  {
+   "id": 37,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Allego il verbale della riunione di ieri con le azioni.",
+   "si": [],
+   "no": [
+    "verbale",
+    "riunione",
+    "azioni"
+   ]
+  },
+  {
+   "id": 38,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Veltramente parlando, il veltro è pronto.",
+   "si": [],
+   "no": [
+    "Veltramente",
+    "veltro"
+   ]
+  },
+  {
+   "id": 39,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Windows 11 e Office 365 vanno aggiornati.",
+   "si": [],
+   "no": [
+    "Windows 11",
+    "Office 365"
+   ]
+  },
+  {
+   "id": 40,
+   "motore": "mac",
+   "gruppo": "Chemistry - must not touch",
+   "testo": "Il treno delle 8:15 arriva al binario 3.",
+   "si": [],
+   "no": [
+    "8:15",
+    "binario 3"
+   ]
+  },
+  {
+   "id": 41,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Scrivimi a marco.bianchi@example.com",
+   "si": [
+    "marco.bianchi@example.com"
+   ],
+   "no": []
+  },
+  {
+   "id": 42,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Il mio cellulare è 333 123 4567",
+   "si": [
+    "333 123 4567"
+   ],
+   "no": []
+  },
+  {
+   "id": 43,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "IBAN IT60 X054 2811 1010 0000 0123 456",
+   "si": [
+    "IT60 X054 2811 1010 0000 0123 456"
+   ],
+   "no": []
+  },
+  {
+   "id": 44,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Codice fiscale RSSMRA85T10A562S",
+   "si": [
+    "RSSMRA85T10A562S"
+   ],
+   "no": []
+  },
+  {
+   "id": 45,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Partita IVA 01234567897 per la fattura.",
+   "si": [
+    "01234567897"
+   ],
+   "no": []
+  },
+  {
+   "id": 46,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Contatta Marco Bianchi per il campione.",
+   "si": [
+    "Marco Bianchi"
+   ],
+   "no": []
+  },
+  {
+   "id": 47,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Password: Gatto77!",
+   "si": [
+    "Gatto77!"
+   ],
+   "no": []
+  },
+  {
+   "id": 48,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Carta 4111 1111 1111 1111 scadenza 12/27",
+   "si": [
+    "4111 1111 1111 1111"
+   ],
+   "no": []
+  },
+  {
+   "id": 49,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Ho visto Marco ieri in reparto.",
+   "si": [],
+   "no": [
+    "Marco",
+    "reparto"
+   ]
+  },
+  {
+   "id": 50,
+   "motore": "mac",
+   "gruppo": "Personal data (Mac)",
+   "testo": "Fai login con Google e poi apri il file.",
+   "si": [],
+   "no": [
+    "login",
+    "Google",
+    "file"
+   ]
+  },
+  {
+   "id": 51,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Domani chiamo Veltra per l'ordine.",
+   "si": [
+    "Veltra"
+   ],
+   "no": [
+    "Domani",
+    "ordine"
+   ]
+  },
+  {
+   "id": 52,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "VELTRA ha confermato.",
+   "si": [
+    "VELTRA"
+   ],
+   "no": []
+  },
+  {
+   "id": 53,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "veltra ha confermato.",
+   "si": [
+    "veltra"
+   ],
+   "no": []
+  },
+  {
+   "id": 54,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Mail da Veltra: ok.",
+   "si": [
+    "Veltra"
+   ],
+   "no": []
+  },
+  {
+   "id": 55,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "(Veltra) e \"Veltra\".",
+   "si": [
+    "Veltra"
+   ],
+   "no": []
+  },
+  {
+   "id": 56,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Veltramente non c'entra.",
+   "si": [],
+   "no": [
+    "Veltramente"
+   ]
+  },
+  {
+   "id": 57,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Il cliente Termoplast Srl paga a 60 giorni.",
+   "si": [
+    "Termoplast Srl"
+   ],
+   "no": [
+    "60 giorni"
+   ]
+  },
+  {
+   "id": 58,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Sentito Termoplast stamattina.",
+   "si": [
+    "Termoplast"
+   ],
+   "no": []
+  },
+  {
+   "id": 59,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Chimica  Adriatica manda il listino.",
+   "si": [
+    "Chimica  Adriatica"
+   ],
+   "no": []
+  },
+  {
+   "id": 60,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Chimica Adriatica\nmanda il listino.",
+   "si": [
+    "Chimica Adriatica"
+   ],
+   "no": []
+  },
+  {
+   "id": 61,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "La Resina XR-77 arriva lunedì.",
+   "si": [
+    "Resina XR-77"
+   ],
+   "no": [
+    "lunedì"
+   ]
+  },
+  {
+   "id": 62,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Cena con Giulia Rossi stasera.",
+   "si": [
+    "Giulia Rossi"
+   ],
+   "no": [
+    "stasera"
+   ]
+  },
+  {
+   "id": 63,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Abito in Via dei Tigli 4 da un anno.",
+   "si": [
+    "Via dei Tigli 4"
+   ],
+   "no": []
+  },
+  {
+   "id": 64,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Il Progetto Aurora parte a marzo.",
+   "si": [
+    "Progetto Aurora"
+   ],
+   "no": [
+    "marzo"
+   ]
+  },
+  {
+   "id": 65,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Codice interno Zeta-9 approvato.",
+   "si": [
+    "Zeta-9"
+   ],
+   "no": [
+    "approvato"
+   ]
+  },
+  {
+   "id": 66,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Chiamami al 347 555 0199.",
+   "si": [
+    "347 555 0199"
+   ],
+   "no": []
+  },
+  {
+   "id": 67,
+   "motore": "diz",
+   "gruppo": "Dictionary only",
+   "testo": "Veltra, Termoplast e Chimica Adriatica alla fiera.",
+   "si": [
+    "Veltra",
+    "Termoplast",
+    "Chimica Adriatica"
+   ],
+   "no": [
+    "fiera"
+   ]
+  },
+  {
+   "id": 68,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Ho visto Marco Bianchi in via Roma 12.",
+   "si": [],
+   "no": [
+    "Marco Bianchi",
+    "via Roma 12"
+   ]
+  },
+  {
+   "id": 69,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Scrivimi a marco.bianchi@example.com",
+   "si": [],
+   "no": [
+    "marco.bianchi@example.com"
+   ]
+  },
+  {
+   "id": 70,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Il mio numero è 333 123 4567",
+   "si": [],
+   "no": [
+    "333 123 4567"
+   ]
+  },
+  {
+   "id": 71,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Usiamo Epikote 828 al 40 %.",
+   "si": [],
+   "no": [
+    "Epikote 828",
+    "40 %"
+   ]
+  },
+  {
+   "id": 72,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Ciao Giulia, come va?",
+   "si": [],
+   "no": [
+    "Giulia"
+   ]
+  },
+  {
+   "id": 73,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Rossi ha vinto la gara.",
+   "si": [],
+   "no": [
+    "Rossi"
+   ]
+  },
+  {
+   "id": 74,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Aurora boreale stupenda.",
+   "si": [],
+   "no": [
+    "Aurora"
+   ]
+  },
+  {
+   "id": 75,
+   "motore": "diz",
+   "gruppo": "Dictionary only - must not touch",
+   "testo": "Zeta e 9 sono due parole.",
+   "si": [],
+   "no": [
+    "Zeta",
+    "9"
+   ]
+  },
+  {
+   "id": 76,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Scrivimi a anna.verdi@example.org",
+   "si": [
+    "anna.verdi@example.org"
+   ],
+   "no": []
+  },
+  {
+   "id": 77,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Chiamami al 333 123 4567",
+   "si": [
+    "333 123 4567"
+   ],
+   "no": []
+  },
+  {
+   "id": 78,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Il fisso è +39 0481 123456",
+   "si": [
+    "+39 0481 123456"
+   ],
+   "no": []
+  },
+  {
+   "id": 79,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "IBAN IT60 X054 2811 1010 0000 0123 456",
+   "si": [
+    "IT60 X054 2811 1010 0000 0123 456"
+   ],
+   "no": []
+  },
+  {
+   "id": 80,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Il mio codice fiscale è RSSMRA85T10A562S",
+   "si": [
+    "RSSMRA85T10A562S"
+   ],
+   "no": []
+  },
+  {
+   "id": 81,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "La password è Gatto77!",
+   "si": [
+    "Gatto77!"
+   ],
+   "no": []
+  },
+  {
+   "id": 82,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "pin: 4821",
+   "si": [
+    "4821"
+   ],
+   "no": []
+  },
+  {
+   "id": 83,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Abito in via Roma 12, 20121 Milano",
+   "si": [
+    "via Roma 12"
+   ],
+   "no": []
+  },
+  {
+   "id": 84,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Il mio collega Marco Bianchi arriva alle 9.",
+   "si": [
+    "Marco Bianchi"
+   ],
+   "no": [
+    "9"
+   ]
+  },
+  {
+   "id": 85,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "My email is john.smith@example.com",
+   "si": [
+    "john.smith@example.com"
+   ],
+   "no": []
+  },
+  {
+   "id": 86,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Call me on +44 7911 123456",
+   "si": [
+    "+44 7911 123456"
+   ],
+   "no": []
+  },
+  {
+   "id": 87,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Carta 4111 1111 1111 1111",
+   "si": [
+    "4111 1111 1111 1111"
+   ],
+   "no": []
+  },
+  {
+   "id": 88,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Cena con Giulia Rossi stasera.",
+   "si": [
+    "Giulia Rossi"
+   ],
+   "no": [
+    "stasera"
+   ]
+  },
+  {
+   "id": 89,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Veltra ha mandato l'ordine.",
+   "si": [
+    "Veltra"
+   ],
+   "no": []
+  },
+  {
+   "id": 90,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone)",
+   "testo": "Passaporto YA1234567 in scadenza.",
+   "si": [
+    "YA1234567"
+   ],
+   "no": []
+  },
+  {
+   "id": 91,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Ciao, ho visto Marco ieri in via Roma.",
+   "si": [],
+   "no": [
+    "Marco",
+    "via Roma"
+   ]
+  },
+  {
+   "id": 92,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Ci vediamo con Giulia alle 8.",
+   "si": [],
+   "no": [
+    "Giulia",
+    "8"
+   ]
+  },
+  {
+   "id": 93,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Fai login con Google e poi pass the salt.",
+   "si": [],
+   "no": [
+    "login",
+    "Google",
+    "pass"
+   ]
+  },
+  {
+   "id": 94,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Ho comprato 3 pizze e 2 birre per 25 euro.",
+   "si": [],
+   "no": [
+    "3 pizze",
+    "2 birre",
+    "25 euro"
+   ]
+  },
+  {
+   "id": 95,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "La riunione è alle 10:30 in sala 2.",
+   "si": [],
+   "no": [
+    "10:30",
+    "sala 2"
+   ]
+  },
+  {
+   "id": 96,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Il 25 dicembre è Natale.",
+   "si": [],
+   "no": [
+    "25 dicembre",
+    "Natale"
+   ]
+  },
+  {
+   "id": 97,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Ho corso 10 km in 52 minuti.",
+   "si": [],
+   "no": [
+    "10 km",
+    "52 minuti"
+   ]
+  },
+  {
+   "id": 98,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Rosa è il mio colore preferito.",
+   "si": [],
+   "no": [
+    "Rosa"
+   ]
+  },
+  {
+   "id": 99,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Vado a Milano con il treno delle 7.",
+   "si": [],
+   "no": [
+    "Milano",
+    "7"
+   ]
+  },
+  {
+   "id": 100,
+   "motore": "auto",
+   "gruppo": "Automatic detection (iPhone) - must not touch",
+   "testo": "Il codice sconto è ESTATE20.",
+   "si": [],
+   "no": [
+    "ESTATE20"
+   ]
+  }
+ ]
+}

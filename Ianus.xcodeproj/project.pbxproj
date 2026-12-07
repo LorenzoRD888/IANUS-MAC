@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03629608B27DA7517E1F1118 /* parole_comuni.txt in Resources */ = {isa = PBXBuildFile; fileRef = DC14D2A879A80D64CE4F2D22 /* parole_comuni.txt */; };
+		11556426AEBD857FC64C7AE8 /* Mascotte.swift in Sources */ = {isa = PBXBuildFile; fileRef = 395040A58B3E2604849C500A /* Mascotte.swift */; };
+		12FFBA2518A9CA82F4E726CF /* prodotti.csv in Resources */ = {isa = PBXBuildFile; fileRef = 00390F632E1C9ECA9ECD9A8B /* prodotti.csv */; };
+		1FB644019AB631D421EC9D22 /* materie_prime.csv in Resources */ = {isa = PBXBuildFile; fileRef = EB79F9B6F4EC05D17A827840 /* materie_prime.csv */; };
+		259D8DB84803D05D6016C457 /* marchi.csv in Resources */ = {isa = PBXBuildFile; fileRef = D1357FD5CCB3B37C3C7E8E3D /* marchi.csv */; };
+		295FBAEA019CC9E3BF684FD0 /* AppleIntelligence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92754AED78BAFBE54F8518E9 /* AppleIntelligence.swift */; };
+		2AE6FB8DCFCB9A8D6DED398E /* Dizionari.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFF0DA85056A427AB3DD913 /* Dizionari.swift */; };
+		2F9FF0EC3ADEE80320B90678 /* Accessibilita.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3E51F3F07652C2C45BD71BD /* Accessibilita.swift */; };
+		7A196C15AEC2A98272036478 /* IanusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFE6B8C094C154CC4CDBAFA7 /* IanusApp.swift */; };
+		7F82C8406FC0B5EAEB37CD66 /* Regole.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF34C617FE085B44ACFC26B /* Regole.swift */; };
+		807F06226300A58B504A87CC /* fornitori.csv in Resources */ = {isa = PBXBuildFile; fileRef = 721EE2A787519F5E9C4D9F80 /* fornitori.csv */; };
+		8DA110E251287A9C2105397C /* sigle.csv in Resources */ = {isa = PBXBuildFile; fileRef = 1AB2211A901B8B0E406E9D32 /* sigle.csv */; };
+		97CB3E1D5DB38975CA72CCD8 /* aziende_pubblico.csv in Resources */ = {isa = PBXBuildFile; fileRef = B7E50FA5C643B4074B547971 /* aziende_pubblico.csv */; };
+		988A577199325EEC0864605A /* Guardia.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAD1E3E6A3F2E80B0982714C /* Guardia.swift */; };
+		376ED93CED1F1C2EB55EB3DC /* FileSensibili.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E68ACE2376ED93CED1F1C2E /* FileSensibili.swift */; };
+		A326E00A13C025BFD84718E3 /* FinestraPrincipale.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC20D4DFD1529A40F194EA3 /* FinestraPrincipale.swift */; };
+		D2E3738069C3CC1063809211 /* VistaFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E92AAD2D2E3738069C3CC10 /* VistaFile.swift */; };
+		A73B1D815C733A5780F8B124 /* Servizio.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE1DDD9F2C6BDD911C957FFF /* Servizio.swift */; };
+		AFEB20640E0C424B7D5B63ED /* Documenti.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E6E56B6AFEB20640E0C424B /* Documenti.swift */; };
+		B3CE699A5A34160D66927CC0 /* Impostazioni.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265B72FFF3EEE94213C2A1A0 /* Impostazioni.swift */; };
+		B808A133CBE2FF9A723A2E68 /* Coordinatore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB8F02BC8C3E84094FE1AFC /* Coordinatore.swift */; };
+		CDC953622D883FD0A4EFA29F /* Rx.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42F69B59CD79BAA9C674F333 /* Rx.swift */; };
+		D7B0EDD28C2C340B1579A566 /* Evidenziatore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3659A202B2C99F30DA0CB6AF /* Evidenziatore.swift */; };
+		D93E43D2C99D567FFE871EA6 /* clienti.csv in Resources */ = {isa = PBXBuildFile; fileRef = 3A96864F831B65493BDE0A10 /* clienti.csv */; };
+		E032A006BA3E6597FDB05B9D /* Controllore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7CBA244C9B3FF8DDD2B5DC1 /* Controllore.swift */; };
+		EB9CCDCC70505B065CEF6CC6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1488753680AA9DCFCFD66EC6 /* Assets.xcassets */; };
+		F5231F71EE1922FC9320350B /* materie_prime_pubblico.csv in Resources */ = {isa = PBXBuildFile; fileRef = B772FE71D501ED9C094E197E /* materie_prime_pubblico.csv */; };
+		FE57AE12C283230840EB1FCF /* VistaImpostazioni.swift in Sources */ = {isa = PBXBuildFile; fileRef = 367BED014F1B130FB95DF157 /* VistaImpostazioni.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00390F632E1C9ECA9ECD9A8B /* prodotti.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = prodotti.csv; sourceTree = "<group>"; };
+		1488753680AA9DCFCFD66EC6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A0000000000000000000001 /* Ianus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ianus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1AB2211A901B8B0E406E9D32 /* sigle.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = sigle.csv; sourceTree = "<group>"; };
+		265B72FFF3EEE94213C2A1A0 /* Impostazioni.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Impostazioni.swift; sourceTree = "<group>"; };
+		3659A202B2C99F30DA0CB6AF /* Evidenziatore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Evidenziatore.swift; sourceTree = "<group>"; };
+		367BED014F1B130FB95DF157 /* VistaImpostazioni.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VistaImpostazioni.swift; sourceTree = "<group>"; };
+		395040A58B3E2604849C500A /* Mascotte.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mascotte.swift; sourceTree = "<group>"; };
+		3A96864F831B65493BDE0A10 /* clienti.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = clienti.csv; sourceTree = "<group>"; };
+		42F69B59CD79BAA9C674F333 /* Rx.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rx.swift; sourceTree = "<group>"; };
+		5FC20D4DFD1529A40F194EA3 /* FinestraPrincipale.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FinestraPrincipale.swift; sourceTree = "<group>"; };
+		7E92AAD2D2E3738069C3CC10 /* VistaFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VistaFile.swift; sourceTree = "<group>"; };
+		6EFF0DA85056A427AB3DD913 /* Dizionari.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dizionari.swift; sourceTree = "<group>"; };
+		721EE2A787519F5E9C4D9F80 /* fornitori.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = fornitori.csv; sourceTree = "<group>"; };
+		92754AED78BAFBE54F8518E9 /* AppleIntelligence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleIntelligence.swift; sourceTree = "<group>"; };
+		AAD1E3E6A3F2E80B0982714C /* Guardia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Guardia.swift; sourceTree = "<group>"; };
+		8E68ACE2376ED93CED1F1C2E /* FileSensibili.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileSensibili.swift; sourceTree = "<group>"; };
+		B772FE71D501ED9C094E197E /* materie_prime_pubblico.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = materie_prime_pubblico.csv; sourceTree = "<group>"; };
+		B7E50FA5C643B4074B547971 /* aziende_pubblico.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = aziende_pubblico.csv; sourceTree = "<group>"; };
+		BCB8F02BC8C3E84094FE1AFC /* Coordinatore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinatore.swift; sourceTree = "<group>"; };
+		BFF34C617FE085B44ACFC26B /* Regole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regole.swift; sourceTree = "<group>"; };
+		D1357FD5CCB3B37C3C7E8E3D /* marchi.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = marchi.csv; sourceTree = "<group>"; };
+		D3E51F3F07652C2C45BD71BD /* Accessibilita.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Accessibilita.swift; sourceTree = "<group>"; };
+		DC14D2A879A80D64CE4F2D22 /* parole_comuni.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = parole_comuni.txt; sourceTree = "<group>"; };
+		DE1DDD9F2C6BDD911C957FFF /* Servizio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Servizio.swift; sourceTree = "<group>"; };
+		5E6E56B6AFEB20640E0C424B /* Documenti.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Documenti.swift; sourceTree = "<group>"; };
+		E7CBA244C9B3FF8DDD2B5DC1 /* Controllore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Controllore.swift; sourceTree = "<group>"; };
+		EB79F9B6F4EC05D17A827840 /* materie_prime.csv */ = {isa = PBXFileReference; lastKnownFileType = text; path = materie_prime.csv; sourceTree = "<group>"; };
+		EFE6B8C094C154CC4CDBAFA7 /* IanusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IanusApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03D6B42B1A88EF007E87AC6D /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				D3E51F3F07652C2C45BD71BD /* Accessibilita.swift */,
+				92754AED78BAFBE54F8518E9 /* AppleIntelligence.swift */,
+				BCB8F02BC8C3E84094FE1AFC /* Coordinatore.swift */,
+				3659A202B2C99F30DA0CB6AF /* Evidenziatore.swift */,
+				AAD1E3E6A3F2E80B0982714C /* Guardia.swift */,
+				8E68ACE2376ED93CED1F1C2E /* FileSensibili.swift */,
+				395040A58B3E2604849C500A /* Mascotte.swift */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		17CE7A676CF795523245F979 /* Ianus */ = {
+			isa = PBXGroup;
+			children = (
+				B0FAF76D74EC70B57C0D7CCA /* Viste */,
+				9616A9CF6C78D893646378EE /* Risorse */,
+				7DCAD61F82A30EE757022A77 /* Motore */,
+				03D6B42B1A88EF007E87AC6D /* Mac */,
+				EFE6B8C094C154CC4CDBAFA7 /* IanusApp.swift */,
+				1488753680AA9DCFCFD66EC6 /* Assets.xcassets */,
+			);
+			path = Ianus;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000004 = {
+			isa = PBXGroup;
+			children = (
+				17CE7A676CF795523245F979 /* Ianus */,
+				1A0000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000001 /* Ianus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32F5423EBE4601D96CBC4690 /* dizionari */ = {
+			isa = PBXGroup;
+			children = (
+				B7E50FA5C643B4074B547971 /* aziende_pubblico.csv */,
+				3A96864F831B65493BDE0A10 /* clienti.csv */,
+				721EE2A787519F5E9C4D9F80 /* fornitori.csv */,
+				D1357FD5CCB3B37C3C7E8E3D /* marchi.csv */,
+				EB79F9B6F4EC05D17A827840 /* materie_prime.csv */,
+				B772FE71D501ED9C094E197E /* materie_prime_pubblico.csv */,
+				DC14D2A879A80D64CE4F2D22 /* parole_comuni.txt */,
+				00390F632E1C9ECA9ECD9A8B /* prodotti.csv */,
+				1AB2211A901B8B0E406E9D32 /* sigle.csv */,
+			);
+			path = dizionari;
+			sourceTree = "<group>";
+		};
+		7DCAD61F82A30EE757022A77 /* Motore */ = {
+			isa = PBXGroup;
+			children = (
+				E7CBA244C9B3FF8DDD2B5DC1 /* Controllore.swift */,
+				6EFF0DA85056A427AB3DD913 /* Dizionari.swift */,
+				265B72FFF3EEE94213C2A1A0 /* Impostazioni.swift */,
+				BFF34C617FE085B44ACFC26B /* Regole.swift */,
+				42F69B59CD79BAA9C674F333 /* Rx.swift */,
+				DE1DDD9F2C6BDD911C957FFF /* Servizio.swift */,
+				5E6E56B6AFEB20640E0C424B /* Documenti.swift */,
+			);
+			path = Motore;
+			sourceTree = "<group>";
+		};
+		9616A9CF6C78D893646378EE /* Risorse */ = {
+			isa = PBXGroup;
+			children = (
+				32F5423EBE4601D96CBC4690 /* dizionari */,
+			);
+			path = Risorse;
+			sourceTree = "<group>";
+		};
+		B0FAF76D74EC70B57C0D7CCA /* Viste */ = {
+			isa = PBXGroup;
+			children = (
+				5FC20D4DFD1529A40F194EA3 /* FinestraPrincipale.swift */,
+				7E92AAD2D2E3738069C3CC10 /* VistaFile.swift */,
+				367BED014F1B130FB95DF157 /* VistaImpostazioni.swift */,
+			);
+			path = Viste;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000006 /* Ianus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000000000000000000000B /* Build configuration list for PBXNativeTarget "Ianus" */;
+			buildPhases = (
+				1A0000000000000000000007 /* Sources */,
+				1A0000000000000000000003 /* Frameworks */,
+				1A0000000000000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ianus;
+			productName = Ianus;
+			productReference = 1A0000000000000000000001 /* Ianus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000009 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					1A0000000000000000000006 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A000000000000000000000A /* Build configuration list for PBXProject "Ianus" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000004;
+			productRefGroup = 1A0000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000006 /* Ianus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB9CCDCC70505B065CEF6CC6 /* Assets.xcassets in Resources */,
+				97CB3E1D5DB38975CA72CCD8 /* aziende_pubblico.csv in Resources */,
+				D93E43D2C99D567FFE871EA6 /* clienti.csv in Resources */,
+				807F06226300A58B504A87CC /* fornitori.csv in Resources */,
+				259D8DB84803D05D6016C457 /* marchi.csv in Resources */,
+				1FB644019AB631D421EC9D22 /* materie_prime.csv in Resources */,
+				F5231F71EE1922FC9320350B /* materie_prime_pubblico.csv in Resources */,
+				03629608B27DA7517E1F1118 /* parole_comuni.txt in Resources */,
+				12FFBA2518A9CA82F4E726CF /* prodotti.csv in Resources */,
+				8DA110E251287A9C2105397C /* sigle.csv in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A196C15AEC2A98272036478 /* IanusApp.swift in Sources */,
+				2F9FF0EC3ADEE80320B90678 /* Accessibilita.swift in Sources */,
+				295FBAEA019CC9E3BF684FD0 /* AppleIntelligence.swift in Sources */,
+				B808A133CBE2FF9A723A2E68 /* Coordinatore.swift in Sources */,
+				D7B0EDD28C2C340B1579A566 /* Evidenziatore.swift in Sources */,
+				988A577199325EEC0864605A /* Guardia.swift in Sources */,
+				376ED93CED1F1C2EB55EB3DC /* FileSensibili.swift in Sources */,
+				11556426AEBD857FC64C7AE8 /* Mascotte.swift in Sources */,
+				E032A006BA3E6597FDB05B9D /* Controllore.swift in Sources */,
+				2AE6FB8DCFCB9A8D6DED398E /* Dizionari.swift in Sources */,
+				B3CE699A5A34160D66927CC0 /* Impostazioni.swift in Sources */,
+				7F82C8406FC0B5EAEB37CD66 /* Regole.swift in Sources */,
+				CDC953622D883FD0A4EFA29F /* Rx.swift in Sources */,
+				A73B1D815C733A5780F8B124 /* Servizio.swift in Sources */,
+				AFEB20640E0C424B7D5B63ED /* Documenti.swift in Sources */,
+				A326E00A13C025BFD84718E3 /* FinestraPrincipale.swift in Sources */,
+				D2E3738069C3CC1063809211 /* VistaFile.swift in Sources */,
+				FE57AE12C283230840EB1FCF /* VistaImpostazioni.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1A000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Ianus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IANUS;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Ianus – sensitive data guard, fully on-device";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.ianus.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Ianus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = IANUS;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Ianus – sensitive data guard, fully on-device";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.ianus.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A000000000000000000000A /* Build configuration list for PBXProject "Ianus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000C /* Debug */,
+				1A000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A000000000000000000000B /* Build configuration list for PBXNativeTarget "Ianus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A000000000000000000000E /* Debug */,
+				1A000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000009 /* Project object */;
+}
